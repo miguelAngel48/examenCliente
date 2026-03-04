@@ -14,7 +14,7 @@ export function Meteoritos() {
 
     const traerDatos = async () => {
         setCargando(true);
-        const api_key = 'falta apiKey';
+        const api_key = 'DEMO_KEY';
         try {
             const res = await fetch(`https://api.nasa.gov/neo/rest/v1/feed?start_date=${fechaInicio}&end_date=${fechaFinal}&api_key=${api_key}`);
             const data = await res.json();

@@ -10,7 +10,7 @@ export function DetalleMeteorito() {
         const traerHistorialCompleto = async () => {
             try {
                 setCargando(true);
-                const api_key = 'falta apiKey'
+                const api_key = 'DEMO_KEY'
                 const res = await fetch(`https://api.nasa.gov/neo/rest/v1/neo/${id}?api_key=${api_key}`);
                 const data = await res.json();
                 setMeteorito(data);
